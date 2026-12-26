@@ -1,0 +1,13 @@
+id = "live_translator"
+name = "Horizon Live Translator"
+version = "0.1.0"
+description = "Real-time Traditional Chinese (zh-TW) translation for all Minecraft servers (chat, NPCs, holograms, tooltips, lore). Press F8 to toggle, F9 to reload config."
+authors = ["vtlinneverdie-max"]
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[native]
+game = "26.4.1"
+horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

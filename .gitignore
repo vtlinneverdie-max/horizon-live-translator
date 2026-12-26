@@ -1,0 +1,6 @@
+.horizon/
+target/
+dist/
+*.hmod
+.DS_Store
+Thumbs.db
